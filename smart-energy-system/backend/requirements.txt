@@ -1,0 +1,16 @@
+# Core Backend (required)
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+pydantic>=2.0.0
+requests>=2.31.0
+
+# ML Engine (recommended — falls back to heuristic mode if omitted)
+numpy>=1.26.0
+scikit-learn>=1.4.0
+
+# Optional: Camera Vision Sensor
+# opencv-python>=4.9.0
+
+# Optional: Raspberry Pi Hardware Sensors (Linux/Pi only)
+# w1thermsensor>=2.3.0
+# RPi.GPIO>=0.7.1
