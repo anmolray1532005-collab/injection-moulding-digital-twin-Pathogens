@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <material name="steel">
+    <color rgba="1 1 1 1"/>
+  </material>
+  <material name="steel_2">
+    <color rgba="0.62745098 0.62745098 0.62745098 1"/>
+  </material>
+</robot>

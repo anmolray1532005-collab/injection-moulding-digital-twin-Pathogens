@@ -1,0 +1,1550 @@
+{
+  "schema_version": "1.0",
+  "robot_name": "injection_moulding_description",
+  "design_intent": "hybrid",
+  "source_app": "Autodesk Fusion",
+  "source_document": "injection moulding machine",
+  "units": {
+    "length": "m",
+    "mass": "kg",
+    "angle": "rad",
+    "inertia": "kg*m^2"
+  },
+  "links": [
+    {
+      "id": "/v4BAAAARlJLZXkAH4sIAAAAAAAA/32Ouw0CMRBESyChADew0v5sr0vgutjzeUugEAKyKwDRCTk5XZBiRI4mGY2eZgaTJk6UcIrYpqNfUtK7Hp/35XS+vm7743DZJ8FJSqqk1ZQH1IwEar2D6YagqBl9xYwRs2WS2TEXoQI9agMlD/DcDaqwbBo8Otn/rVGdhkhAKbHOBgtoKys0NnFp2p2+z/EDviyG88cAAAA=",
+      "name": "base_link:1",
+      "pose_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "is_grounded": true,
+      "is_root_component": false,
+      "is_suppressed": false,
+      "is_visible": true,
+      "is_external": false,
+      "inertial": {
+        "mass": 112.30716919576025,
+        "com_world": [
+          -0.06817694199086069,
+          0.1008182356580753,
+          0.08031058961958641
+        ],
+        "inertia_world": [
+          [
+            2.5749297597710905,
+            0.77261689830114,
+            1.1496846375498146
+          ],
+          [
+            0.77261689830114,
+            4.603978272049865,
+            -0.913914964091526
+          ],
+          [
+            1.1496846375498146,
+            -0.913914964091526,
+            5.066402795757066
+          ]
+        ],
+        "inertia_is_at_origin": true,
+        "inertia_origin_world": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "visuals": [
+        {
+          "file": "meshes/base_link_1.stl",
+          "format": "stl",
+          "unit_scale": 0.001,
+          "mesh_frame": "link",
+          "bounds_world": [
+            [
+              -0.33955440607246284,
+              -0.00101,
+              -0.00501
+            ],
+            [
+              0.25000999999999995,
+              0.20001000000000002,
+              0.20001000000000002
+            ]
+          ],
+          "material_name": "Steel",
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          }
+        }
+      ],
+      "collisions": [
+        {
+          "file": "meshes/base_link_1.stl",
+          "format": "stl",
+          "unit_scale": 0.001,
+          "mesh_frame": "link",
+          "bounds_world": [
+            [
+              -0.33955440607246284,
+              -0.00101,
+              -0.00501
+            ],
+            [
+              0.25000999999999995,
+              0.20001000000000002,
+              0.20001000000000002
+            ]
+          ],
+          "material_name": "Steel",
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          }
+        }
+      ],
+      "metadata": {
+        "component_name": "base_link",
+        "is_assembly_context": false,
+        "body_count": 1,
+        "material_name": "Steel",
+        "bounds_world": [
+          [
+            -0.33955440607246284,
+            -0.00101,
+            -0.00501
+          ],
+          [
+            0.25000999999999995,
+            0.20001000000000002,
+            0.20001000000000002
+          ]
+        ]
+      }
+    },
+    {
+      "id": "/v4BAAAARlJLZXkAH4sIAAAAAAAA/32OvQ1CMQyER6BhAC9gyU78k4zA2yIveR6BQSjo3gCITejp2YKWIHp0zfn06XwEAgkYaIpTmY5/icHbj8/7cjpfX7f9cbjsk0iQDZzFi6QNXYlRSu9YZBAKiVJbSSlitkyyr43GcENmcpS2GdbRK4aEmNVNh8b/X02jcS4VabIowY7VxedJrVfXbDV/t38A2DEQlccAAAA=",
+      "name": "pusher:1",
+      "pose_world": [
+        [
+          0.9999999999999948,
+          2.340108596468092e-15,
+          -3.4273643646480633e-15,
+          0.12999999999999903
+        ],
+        [
+          -4.647323242288082e-16,
+          0.9999999999999879,
+          -6.938893903907228e-18,
+          0.09950000000000005
+        ],
+        [
+          8.63434769250222e-16,
+          -5.620504062164855e-16,
+          0.9999999999999893,
+          0.1400000000000002
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "is_grounded": false,
+      "is_root_component": false,
+      "is_suppressed": false,
+      "is_visible": true,
+      "is_external": false,
+      "inertial": {
+        "mass": 0.4715412691952504,
+        "com_world": [
+          0.15322446755278016,
+          0.09948950851373801,
+          0.13998127578015498
+        ],
+        "inertia_world": [
+          [
+            0.013949649746863782,
+            -0.007188735164609688,
+            -0.01011353477965316
+          ],
+          [
+            -0.007188735164609688,
+            0.02157014291993452,
+            -0.006566998054031803
+          ],
+          [
+            -0.01011353477965316,
+            -0.006566998054031803,
+            0.016997809624489702
+          ]
+        ],
+        "inertia_is_at_origin": true,
+        "inertia_origin_world": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "visuals": [
+        {
+          "file": "meshes/pusher_1.stl",
+          "format": "stl",
+          "unit_scale": 0.001,
+          "mesh_frame": "link",
+          "bounds_world": [
+            [
+              0.05498999999999932,
+              0.07948000000000026,
+              0.11998000000000034
+            ],
+            [
+              0.23001999999999864,
+              0.11951999999999985,
+              0.1600200000000001
+            ]
+          ],
+          "material_name": "Steel",
+          "color": {
+            "r": 0.6274509803921569,
+            "g": 0.6274509803921569,
+            "b": 0.6274509803921569,
+            "a": 1.0
+          }
+        }
+      ],
+      "collisions": [
+        {
+          "file": "meshes/pusher_1.stl",
+          "format": "stl",
+          "unit_scale": 0.001,
+          "mesh_frame": "link",
+          "bounds_world": [
+            [
+              0.05498999999999932,
+              0.07948000000000026,
+              0.11998000000000034
+            ],
+            [
+              0.23001999999999864,
+              0.11951999999999985,
+              0.1600200000000001
+            ]
+          ],
+          "material_name": "Steel",
+          "color": {
+            "r": 0.6274509803921569,
+            "g": 0.6274509803921569,
+            "b": 0.6274509803921569,
+            "a": 1.0
+          }
+        }
+      ],
+      "metadata": {
+        "component_name": "pusher",
+        "is_assembly_context": false,
+        "body_count": 2,
+        "material_name": "Steel",
+        "bounds_world": [
+          [
+            0.05498999999999932,
+            0.07948000000000026,
+            0.11998000000000034
+          ],
+          [
+            0.23001999999999864,
+            0.11951999999999985,
+            0.1600200000000001
+          ]
+        ]
+      }
+    },
+    {
+      "id": "/v4BAAAARlJLZXkAH4sIAAAAAAAA/32Ouw0CQQxESyChADdgyfZ5194SoAvffkqgEAKyKwDRCTk5XZCyJ3I0yWj0NDMECgIMNMXi0/EvyfCx4+txPl1u7/v2PFy3SQgsGYzVXKWjJWJUrxVdG6GSJoqVEo0xWyYZHiXz6NiHTHIhwcKuGGaWNagVs/9b0diMpWEM2he4YenKuHhV79FiZd+/fwFVGk4RxwAAAA==",
+      "name": "motor:1",
+      "pose_world": [
+        [
+          0.9999999999999833,
+          -3.382710778154804e-15,
+          -6.3228392885776e-16,
+          0.12499999999999997
+        ],
+        [
+          8.291978215169141e-15,
+          1.0000000000000229,
+          9.318419442923202e-29,
+          0.09949999999999935
+        ],
+        [
+          8.91651723625106e-16,
+          -5.749953902162707e-16,
+          1.0000000000000067,
+          0.14000000000000024
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "is_grounded": false,
+      "is_root_component": false,
+      "is_suppressed": false,
+      "is_visible": true,
+      "is_external": false,
+      "inertial": {
+        "mass": 1.3066631514541662,
+        "com_world": [
+          0.2692544563866807,
+          0.09949091340144892,
+          0.13947733281769284
+        ],
+        "inertia_world": [
+          [
+            0.03886657303549125,
+            -0.03500352424674831,
+            -0.04907602252931926
+          ],
+          [
+            -0.03500352424674831,
+            0.12096348462707963,
+            -0.018132759129067286
+          ],
+          [
+            -0.04907602252931926,
+            -0.018132759129067286,
+            0.10845830977203917
+          ]
+        ],
+        "inertia_is_at_origin": true,
+        "inertia_origin_world": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "visuals": [
+        {
+          "file": "meshes/motor_1.stl",
+          "format": "stl",
+          "unit_scale": 0.001,
+          "mesh_frame": "link",
+          "bounds_world": [
+            [
+              0.2249899999999982,
+              0.0694899999999995,
+              0.08499000000000054
+            ],
+            [
+              0.3050099999999971,
+              0.12951000000000154,
+              0.16501000000000057
+            ]
+          ],
+          "material_name": "Steel",
+          "color": {
+            "r": 0.6274509803921569,
+            "g": 0.6274509803921569,
+            "b": 0.6274509803921569,
+            "a": 1.0
+          }
+        }
+      ],
+      "collisions": [
+        {
+          "file": "meshes/motor_1.stl",
+          "format": "stl",
+          "unit_scale": 0.001,
+          "mesh_frame": "link",
+          "bounds_world": [
+            [
+              0.2249899999999982,
+              0.0694899999999995,
+              0.08499000000000054
+            ],
+            [
+              0.3050099999999971,
+              0.12951000000000154,
+              0.16501000000000057
+            ]
+          ],
+          "material_name": "Steel",
+          "color": {
+            "r": 0.6274509803921569,
+            "g": 0.6274509803921569,
+            "b": 0.6274509803921569,
+            "a": 1.0
+          }
+        }
+      ],
+      "metadata": {
+        "component_name": "motor",
+        "is_assembly_context": false,
+        "body_count": 1,
+        "material_name": "Steel",
+        "bounds_world": [
+          [
+            0.2249899999999982,
+            0.0694899999999995,
+            0.08499000000000054
+          ],
+          [
+            0.3050099999999971,
+            0.12951000000000154,
+            0.16501000000000057
+          ]
+        ]
+      }
+    },
+    {
+      "id": "/v4BAAAARlJLZXkAH4sIAAAAAAAA/42PsQ0CQQwESyChgGvAku3znX0lQBf/vnMJFEJA9gUgOiEnpwtSXv85QpusViPtLiZJnCjhKmJbHe1JTR89vh7n0+X2vi/Pw3VZCU65JiVREx6gBQnE3MGkIwhKwWnGghE7Oah6L7kAhTUQUoU2ekAVG44SjcU2LqJyRINqMkDGaNC0K3g4D5x7Nqbfm9wdw9sEHCogkxSY+jwDc3TVnLuXtn37tw2/+tWvNxkBAAA=",
+      "name": "Slider:1",
+      "pose_world": [
+        [
+          1.0,
+          -6.123233995736766e-17,
+          6.123233995736766e-17,
+          -0.004999999999999948
+        ],
+        [
+          6.123233995736766e-17,
+          1.0,
+          -6.123233995736766e-17,
+          3.9079562720542494e-17
+        ],
+        [
+          -6.123233995736766e-17,
+          6.123233995736766e-17,
+          1.0,
+          2.93939304417411e-17
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "is_grounded": false,
+      "is_root_component": false,
+      "is_suppressed": false,
+      "is_visible": true,
+      "is_external": false,
+      "inertial": {
+        "mass": 1.2575424396713704,
+        "com_world": [
+          -0.12415692883301926,
+          0.10020308018871334,
+          0.14787072573300697
+        ],
+        "inertia_world": [
+          [
+            0.04181959902808323,
+            0.015645184769950252,
+            0.02309254915423158
+          ],
+          [
+            0.015645184769950252,
+            0.0476052694107163,
+            -0.018633605488591738
+          ],
+          [
+            0.02309254915423158,
+            -0.018633605488591738,
+            0.033078487568618684
+          ]
+        ],
+        "inertia_is_at_origin": true,
+        "inertia_origin_world": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "visuals": [
+        {
+          "file": "meshes/slider_1.stl",
+          "format": "stl",
+          "unit_scale": 0.001,
+          "mesh_frame": "link",
+          "bounds_world": [
+            [
+              -0.1375544060724692,
+              0.049989999999999646,
+              0.10268455995398501
+            ],
+            [
+              -0.1045344060724619,
+              0.15001,
+              0.19001000000000004
+            ]
+          ],
+          "material_name": "Steel",
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          }
+        }
+      ],
+      "collisions": [
+        {
+          "file": "meshes/slider_1.stl",
+          "format": "stl",
+          "unit_scale": 0.001,
+          "mesh_frame": "link",
+          "bounds_world": [
+            [
+              -0.1375544060724692,
+              0.049989999999999646,
+              0.10268455995398501
+            ],
+            [
+              -0.1045344060724619,
+              0.15001,
+              0.19001000000000004
+            ]
+          ],
+          "material_name": "Steel",
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          }
+        }
+      ],
+      "metadata": {
+        "component_name": "Slider",
+        "is_assembly_context": false,
+        "body_count": 1,
+        "material_name": "Steel",
+        "bounds_world": [
+          [
+            -0.1375544060724692,
+            0.049989999999999646,
+            0.10268455995398501
+          ],
+          [
+            -0.1045344060724619,
+            0.15001,
+            0.19001000000000004
+          ]
+        ]
+      }
+    },
+    {
+      "id": "/v4BAAAARlJLZXkAH4sIAAAAAAAA/32PvQ1CMQyER6BhgCxgyXGc2BkBtsiPPQKDUNC9ARCb0NOzBS3Ro0fXnE6fzj4MHCjEgEuRdLn4S0r4yPH1OJ8ut/d9ex6u2yIopBIksiiTgWSMwDoGKE8ERs7YOmZ0Xy2LtFjGzClDdK3AUQSqTYfCagPZK7H+v2WO5CQOtXMHzj2BplahmRQcebZU+v7zznoh9wpF2YDNKlSZAsMHGfaZlNbOL7/2t4jxAAAA",
+      "name": "Mould 1:1",
+      "pose_world": [
+        [
+          0.9999999999999957,
+          -8.522662450027913e-16,
+          -1.1044217138856576e-15,
+          -0.3568696604128037
+        ],
+        [
+          2.4065784794780052e-15,
+          0.9999999999999971,
+          3.6862219483967094e-15,
+          -0.029705716206197694
+        ],
+        [
+          -7.632783294297769e-17,
+          -1.806601946551332e-15,
+          0.9999999999999992,
+          -0.00021180549570212412
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "is_grounded": false,
+      "is_root_component": false,
+      "is_suppressed": false,
+      "is_visible": true,
+      "is_external": false,
+      "inertial": {
+        "mass": 1.2575424396713704,
+        "com_world": [
+          -0.12415692883301926,
+          0.10020308018871334,
+          0.14787072573300697
+        ],
+        "inertia_world": [
+          [
+            0.04181959902808323,
+            0.015645184769950252,
+            0.02309254915423158
+          ],
+          [
+            0.015645184769950252,
+            0.0476052694107163,
+            -0.018633605488591738
+          ],
+          [
+            0.02309254915423158,
+            -0.018633605488591738,
+            0.033078487568618684
+          ]
+        ],
+        "inertia_is_at_origin": true,
+        "inertia_origin_world": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "visuals": [],
+      "collisions": [],
+      "metadata": {
+        "component_name": "Mould 1",
+        "is_assembly_context": false,
+        "body_count": 0,
+        "material_name": "Steel",
+        "bounds_world": [
+          [
+            -0.8839585971249195,
+            -0.04634062942183645,
+            0.01719099138150033
+          ],
+          [
+            -0.8509385971249123,
+            0.053679370578164215,
+            0.10451643142751563
+          ]
+        ]
+      }
+    },
+    {
+      "id": "/v4BAAAARlJLZXkAH4sIAAAAAAAA/31OsQ0CMRAbgYYBboGTfPm73GUE2OKT/4zAIBR0PwBiE3p6tqAlL3rkxrIt2yClREIYkBSDyU/J9PHj63E+XW7v+/Y8XLeRSDRlclEPTSu7QVijNQ5dwAo1zBWG3kfLSMZqvZQ2s/nuLw1cLCt7t2oCxGT+fysXQ53KwmX1mbXBuWpShoRYzy5I+3N8ATNd8rnHAAAA",
+      "name": "Controller:1",
+      "pose_world": [
+        [
+          0.9999999999999808,
+          -7.126244039312498e-15,
+          -1.7429927370346013e-15,
+          -0.004999999999999539
+        ],
+        [
+          7.008282842946152e-16,
+          0.9999999999999674,
+          -3.944304526105059e-31,
+          3.0908609005564358e-15
+        ],
+        [
+          1.1336441362424191e-30,
+          4.8372243744392644e-15,
+          0.9999999999999835,
+          2.2382096176443156e-15
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "is_grounded": false,
+      "is_root_component": false,
+      "is_suppressed": false,
+      "is_visible": true,
+      "is_external": false,
+      "inertial": {
+        "mass": 7.84353061735151,
+        "com_world": [
+          -0.004558737011020888,
+          0.10013268682639652,
+          0.14999501667358006
+        ],
+        "inertia_world": [
+          [
+            0.2877276142465032,
+            0.003580049381612843,
+            0.0053639398675530345
+          ],
+          [
+            0.003580049381612843,
+            0.18481238472796013,
+            -0.11780923294600024
+          ],
+          [
+            0.0053639398675530345,
+            -0.11780923294600024,
+            0.1065146555985862
+          ]
+        ],
+        "inertia_is_at_origin": true,
+        "inertia_origin_world": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "visuals": [
+        {
+          "file": "meshes/controller_1.stl",
+          "format": "stl",
+          "unit_scale": 0.001,
+          "mesh_frame": "link",
+          "bounds_world": [
+            [
+              -0.0345544060724636,
+              -9.999999996929525e-06,
+              0.09999000000000059
+            ],
+            [
+              0.02046559392753696,
+              0.2000099999999966,
+              0.21101000002980205
+            ]
+          ],
+          "material_name": "Steel",
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          }
+        }
+      ],
+      "collisions": [
+        {
+          "file": "meshes/controller_1.stl",
+          "format": "stl",
+          "unit_scale": 0.001,
+          "mesh_frame": "link",
+          "bounds_world": [
+            [
+              -0.0345544060724636,
+              -9.999999996929525e-06,
+              0.09999000000000059
+            ],
+            [
+              0.02046559392753696,
+              0.2000099999999966,
+              0.21101000002980205
+            ]
+          ],
+          "material_name": "Steel",
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          }
+        }
+      ],
+      "metadata": {
+        "component_name": "Controller",
+        "is_assembly_context": false,
+        "body_count": 1,
+        "material_name": "Steel",
+        "bounds_world": [
+          [
+            -0.0345544060724636,
+            -9.999999996929525e-06,
+            0.09999000000000059
+          ],
+          [
+            0.02046559392753696,
+            0.2000099999999966,
+            0.21101000002980205
+          ]
+        ]
+      }
+    },
+    {
+      "id": "/v4BAAAARlJLZXkAH4sIAAAAAAAA/31OsRECMQwbgYYBvIDv7MSJkxH4Lez8ewQGoaD7ATg2oadnC1rC0XNqdJJOEoFAAgaa4NQm459S4a3H5305na+v2/44XPaZSJArKIs2SRtqIUZpY2CTlVBICplToYjZMpO+ZeZaGcOiT98yduuKroM0NMiN/2+tubSckqMLV5TIFb17YDET6z4sr+n7/QNTARm1xwAAAA==",
+      "name": "heating barrel :1",
+      "pose_world": [
+        [
+          0.9999999999999957,
+          5.4262150328555914e-15,
+          -1.3911300873492573e-14,
+          0.12999999999999884
+        ],
+        [
+          0.0,
+          1.0000000000000024,
+          9.304568106743834e-29,
+          0.09950000000000002
+        ],
+        [
+          8.91651723625112e-16,
+          -8.008583870870079e-15,
+          1.0000000000000044,
+          0.1400000000000002
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "is_grounded": false,
+      "is_root_component": false,
+      "is_suppressed": false,
+      "is_visible": true,
+      "is_external": false,
+      "inertial": {
+        "mass": 3.0959900380038885,
+        "com_world": [
+          0.11034351142143374,
+          0.0994629767942078,
+          0.13946753704638462
+        ],
+        "inertia_world": [
+          [
+            0.09241797459693,
+            -0.03397623324983047,
+            -0.047608579918823425
+          ],
+          [
+            -0.03397623324983047,
+            0.10809193092309925,
+            -0.04295108001441165
+          ],
+          [
+            -0.047608579918823425,
+            -0.04295108001441165,
+            0.07845283264667699
+          ]
+        ],
+        "inertia_is_at_origin": true,
+        "inertia_origin_world": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "visuals": [
+        {
+          "file": "meshes/heating_barrel_1.stl",
+          "format": "stl",
+          "unit_scale": 0.001,
+          "mesh_frame": "link",
+          "bounds_world": [
+            [
+              0.014989999999998851,
+              0.07448999999999993,
+              0.09498999999999931
+            ],
+            [
+              0.20500999999999928,
+              0.12451000000000008,
+              0.16501000000000057
+            ]
+          ],
+          "material_name": "Steel",
+          "color": {
+            "r": 0.6274509803921569,
+            "g": 0.6274509803921569,
+            "b": 0.6274509803921569,
+            "a": 1.0
+          }
+        }
+      ],
+      "collisions": [
+        {
+          "file": "meshes/heating_barrel_1.stl",
+          "format": "stl",
+          "unit_scale": 0.001,
+          "mesh_frame": "link",
+          "bounds_world": [
+            [
+              0.014989999999998851,
+              0.07448999999999993,
+              0.09498999999999931
+            ],
+            [
+              0.20500999999999928,
+              0.12451000000000008,
+              0.16501000000000057
+            ]
+          ],
+          "material_name": "Steel",
+          "color": {
+            "r": 0.6274509803921569,
+            "g": 0.6274509803921569,
+            "b": 0.6274509803921569,
+            "a": 1.0
+          }
+        }
+      ],
+      "metadata": {
+        "component_name": "heating barrel ",
+        "is_assembly_context": false,
+        "body_count": 1,
+        "material_name": "Steel",
+        "bounds_world": [
+          [
+            0.014989999999998851,
+            0.07448999999999993,
+            0.09498999999999931
+          ],
+          [
+            0.20500999999999928,
+            0.12451000000000008,
+            0.16501000000000057
+          ]
+        ]
+      }
+    },
+    {
+      "id": "/v4BAAAARlJLZXkAH4sIAAAAAAAA/32PsQ1CMQxER6BhgCxgyXacxBkBtkj84xEYhILuD4DYhJ6eLWjJ5/fomtPp6ezDIIEDBZwi1uloT3L4lOPrcT5dbu/7+jxc10lwiDkUkqLCA0pCAlEzUFkQBCVh65jQfScxLm6DFqC6kYIOnYfDWJKmntGz68apaxQbCH2Ig/jsboQRUKIMLdqM7P9PtWVVrg0qjnmJu0FXr9DRiJuVXPW38QuCffuM7wAAAA==",
+      "name": "Component27:1",
+      "pose_world": [
+        [
+          0.9999999999999991,
+          -1.3877787807814672e-17,
+          -1.3373657533824966e-29,
+          8.504308368628699e-16
+        ],
+        [
+          1.3877787807814241e-17,
+          0.9999999999999991,
+          1.1832913578315177e-30,
+          -0.0004999999999999227
+        ],
+        [
+          -1.3607850615062454e-29,
+          6.508102468073347e-30,
+          1.0,
+          -9.697915910428132e-16
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "is_grounded": true,
+      "is_root_component": false,
+      "is_suppressed": false,
+      "is_visible": true,
+      "is_external": false,
+      "inertial": {
+        "mass": 0.003853359739168565,
+        "com_world": [
+          0.200000000000521,
+          0.09949999999999999,
+          0.17750000000000032
+        ],
+        "inertia_world": [
+          [
+            0.00015976085673461302,
+            -7.668185880965423e-05,
+            -0.0001367942707408407
+          ],
+          [
+            -7.668185880965423e-05,
+            0.00027574602154289995,
+            -6.805514969339095e-05
+          ],
+          [
+            -0.0001367942707408407,
+            -6.805514969339095e-05,
+            0.00019229565607365695
+          ]
+        ],
+        "inertia_is_at_origin": true,
+        "inertia_origin_world": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "visuals": [
+        {
+          "file": "meshes/component27_1.stl",
+          "format": "stl",
+          "unit_scale": 0.001,
+          "mesh_frame": "link",
+          "bounds_world": [
+            [
+              0.197489999999998,
+              0.09699,
+              0.16499000000000028
+            ],
+            [
+              0.20250999999999839,
+              0.10200999999999999,
+              0.19001000000000037
+            ]
+          ],
+          "material_name": "Steel",
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          }
+        }
+      ],
+      "collisions": [
+        {
+          "file": "meshes/component27_1.stl",
+          "format": "stl",
+          "unit_scale": 0.001,
+          "mesh_frame": "link",
+          "bounds_world": [
+            [
+              0.197489999999998,
+              0.09699,
+              0.16499000000000028
+            ],
+            [
+              0.20250999999999839,
+              0.10200999999999999,
+              0.19001000000000037
+            ]
+          ],
+          "material_name": "Steel",
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          }
+        }
+      ],
+      "metadata": {
+        "component_name": "Component27",
+        "is_assembly_context": false,
+        "body_count": 1,
+        "material_name": "Steel",
+        "bounds_world": [
+          [
+            0.197489999999998,
+            0.09699,
+            0.16499000000000028
+          ],
+          [
+            0.20250999999999839,
+            0.10200999999999999,
+            0.19001000000000037
+          ]
+        ]
+      }
+    },
+    {
+      "id": "/v4BAAAARlJLZXkAH4sIAAAAAAAA/32OsQ1CMQxER6BhAC9gyc63E2cE2OInjkdgEAq6PwBiE3p6tqAlX/TomtPp6e4IBBIw0BQnm45/SYZPOb4e59Pl9r5vz8N1m0SCJUNhKSZpYFFiFOsdTZxQSJTWRkoRs2WStHj0wY5cd1IosKUROFxNW6bIYf+3zLNW1oY8POYWC65cBWkNy9E6y4j9+xehQCqnxwAAAA==",
+      "name": "Funnel:1",
+      "pose_world": [
+        [
+          0.9999999999999991,
+          -1.3877787807814672e-17,
+          -1.3373657533824966e-29,
+          8.504308368628699e-16
+        ],
+        [
+          1.3877787807814241e-17,
+          0.9999999999999991,
+          1.1832913578315177e-30,
+          -0.0004999999999999227
+        ],
+        [
+          -1.3607850615062454e-29,
+          6.508102468073347e-30,
+          1.0,
+          -9.697915910428132e-16
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "is_grounded": false,
+      "is_root_component": false,
+      "is_suppressed": false,
+      "is_visible": true,
+      "is_external": false,
+      "inertial": {
+        "mass": 0.009036680829906597,
+        "com_world": [
+          0.20000000000176563,
+          0.09950000000000161,
+          0.19995765687707365
+        ],
+        "inertia_world": [
+          [
+            0.00045548745624108227,
+            -0.00017982994851672887,
+            -0.00036139070494194895
+          ],
+          [
+            -0.00017982994851672887,
+            0.0007274892900856438,
+            -0.00017979187570706456
+          ],
+          [
+            -0.00036139070494194895,
+            -0.00017979187570706456,
+            0.0004518017531162083
+          ]
+        ],
+        "inertia_is_at_origin": true,
+        "inertia_origin_world": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "visuals": [
+        {
+          "file": "meshes/funnel_1.stl",
+          "format": "stl",
+          "unit_scale": 0.001,
+          "mesh_frame": "link",
+          "bounds_world": [
+            [
+              0.18498999999999768,
+              0.08449000000000002,
+              0.16498000000000027
+            ],
+            [
+              0.2150099999999977,
+              0.11450999999999997,
+              0.23500999999999755
+            ]
+          ],
+          "material_name": "Steel",
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          }
+        }
+      ],
+      "collisions": [
+        {
+          "file": "meshes/funnel_1.stl",
+          "format": "stl",
+          "unit_scale": 0.001,
+          "mesh_frame": "link",
+          "bounds_world": [
+            [
+              0.18498999999999768,
+              0.08449000000000002,
+              0.16498000000000027
+            ],
+            [
+              0.2150099999999977,
+              0.11450999999999997,
+              0.23500999999999755
+            ]
+          ],
+          "material_name": "Steel",
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          }
+        }
+      ],
+      "metadata": {
+        "component_name": "Funnel",
+        "is_assembly_context": false,
+        "body_count": 1,
+        "material_name": "Steel",
+        "bounds_world": [
+          [
+            0.18498999999999768,
+            0.08449000000000002,
+            0.16498000000000027
+          ],
+          [
+            0.2150099999999977,
+            0.11450999999999997,
+            0.23500999999999755
+          ]
+        ]
+      }
+    },
+    {
+      "id": "/v4BAAAARlJLZXkAH4sIAAAAAAAA/32OsQ1CMQxER6BhAC9gyXGc2BkBtviOkxEYhIKOARCb0NOzBS1B9Oia0+np7ggEGBLQUmJbLv2SCm/dP+/Hw+nyul0fu/N1EQy5giZREx6ohRKK9Y4mQSgkhTanQnOulkWyNe1tbBijGEqniuaRkYNJ3HVQtv9bId7Co2OeraC4bWhKjs28lZlm1WHf7x9fjLN7xwAAAA==",
+      "name": "Component28:1",
+      "pose_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.0010000000000000009
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.4901161193847657e-09
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.00024999795109032164
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "is_grounded": false,
+      "is_root_component": false,
+      "is_suppressed": false,
+      "is_visible": true,
+      "is_external": false,
+      "inertial": {
+        "mass": 0.05080520151411297,
+        "com_world": [
+          -0.043659362809174825,
+          0.09999999999999998,
+          0.13774999999999998
+        ],
+        "inertia_world": [
+          [
+            0.0014886459635770274,
+            0.0002218122725497896,
+            0.00030554640543733525
+          ],
+          [
+            0.0002218122725497896,
+            0.0010644186769680956,
+            -0.0006998416508569061
+          ],
+          [
+            0.00030554640543733525,
+            -0.0006998416508569061,
+            0.0006183395055439642
+          ]
+        ],
+        "inertia_is_at_origin": true,
+        "inertia_origin_world": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "visuals": [
+        {
+          "file": "meshes/component28_1.stl",
+          "format": "stl",
+          "unit_scale": 0.001,
+          "mesh_frame": "link",
+          "bounds_world": [
+            [
+              -0.048554406072462836,
+              0.07498999962747097,
+              0.1252399998137355
+            ],
+            [
+              -0.040534406072462836,
+              0.12501000037252902,
+              0.1502600001862645
+            ]
+          ],
+          "material_name": "Steel",
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          }
+        }
+      ],
+      "collisions": [
+        {
+          "file": "meshes/component28_1.stl",
+          "format": "stl",
+          "unit_scale": 0.001,
+          "mesh_frame": "link",
+          "bounds_world": [
+            [
+              -0.048554406072462836,
+              0.07498999962747097,
+              0.1252399998137355
+            ],
+            [
+              -0.040534406072462836,
+              0.12501000037252902,
+              0.1502600001862645
+            ]
+          ],
+          "material_name": "Steel",
+          "color": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          }
+        }
+      ],
+      "metadata": {
+        "component_name": "Component28",
+        "is_assembly_context": false,
+        "body_count": 1,
+        "material_name": "Steel",
+        "bounds_world": [
+          [
+            -0.048554406072462836,
+            0.07498999962747097,
+            0.1252399998137355
+          ],
+          [
+            -0.040534406072462836,
+            0.12501000037252902,
+            0.1502600001862645
+          ]
+        ]
+      }
+    }
+  ],
+  "joints": [
+    {
+      "id": "/v4BAAAARlJLZXkAH4sIAAAAAAAA/zNQsFAwAEJDBSMgBrOMLIAsQwUTkIiZwndzkaurvTzLpj1YOfcU/6S5QBVGCsZmCuaGJuYWJkapuuamBoa6JhbJyboWJikGuiYGJqYGiUkGpgZpaWC1QDMY0ADYPgMFsHUg601NLQyNzAEo04gAiwAAAA==",
+      "name": "Rigid 9",
+      "joint_type": "fixed",
+      "parent_id": "/v4BAAAARlJLZXkAH4sIAAAAAAAA/32Ouw0CMRBESyChADew0v5sr0vgutjzeUugEAKyKwDRCTk5XZBiRI4mGY2eZgaTJk6UcIrYpqNfUtK7Hp/35XS+vm7743DZJ8FJSqqk1ZQH1IwEar2D6YagqBl9xYwRs2WS2TEXoQI9agMlD/DcDaqwbBo8Otn/rVGdhkhAKbHOBgtoKys0NnFp2p2+z/EDviyG88cAAAA=",
+      "child_id": "/v4BAAAARlJLZXkAH4sIAAAAAAAA/31OsRECMQwbgYYBvIDv7MSJkxH4Lez8ewQGoaD7ATg2oadnC1rC0XNqdJJOEoFAAgaa4NQm459S4a3H5305na+v2/44XPaZSJArKIs2SRtqIUZpY2CTlVBICplToYjZMpO+ZeZaGcOiT98yduuKroM0NMiN/2+tubSckqMLV5TIFb17YDET6z4sr+n7/QNTARm1xwAAAA==",
+      "origin_world": [
+        0.10999999999999929,
+        0.09950000000000002,
+        0.11500000000000007
+      ],
+      "axis_world": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "limits": null,
+      "source_joint_type": "RigidJointType",
+      "is_as_built": false,
+      "is_rigid_group": false,
+      "is_suppressed": false,
+      "damping": 0.0,
+      "friction": 0.0,
+      "metadata": {
+        "scope": "root"
+      }
+    },
+    {
+      "id": "/v4BAAAARlJLZXkAH4sIAAAAAAAA/zNQsFAwAEJDBSMgBrOMLIAsQwUTkIiZwndzkaurvTzLpj1YOfcU/6S5QBVGCsZmCuaGJuYWJkapuuamBoa6JhbJyboWJikGuiYGJqYGiUkGpgZpaWC1QDMY0ADYPgMFsHUg601NLYyMjAD+maRyiwAAAA==",
+      "name": "Rigid 10",
+      "joint_type": "fixed",
+      "parent_id": "/v4BAAAARlJLZXkAH4sIAAAAAAAA/32Ouw0CMRBESyChADew0v5sr0vgutjzeUugEAKyKwDRCTk5XZBiRI4mGY2eZgaTJk6UcIrYpqNfUtK7Hp/35XS+vm7743DZJ8FJSqqk1ZQH1IwEar2D6YagqBl9xYwRs2WS2TEXoQI9agMlD/DcDaqwbBo8Otn/rVGdhkhAKbHOBgtoKys0NnFp2p2+z/EDviyG88cAAAA=",
+      "child_id": "/v4BAAAARlJLZXkAH4sIAAAAAAAA/31OsQ0CMRAbgYYBboGTfPm73GUE2OKT/4zAIBR0PwBiE3p6tqAlL3rkxrIt2yClREIYkBSDyU/J9PHj63E+XW7v+/Y8XLeRSDRlclEPTSu7QVijNQ5dwAo1zBWG3kfLSMZqvZQ2s/nuLw1cLCt7t2oCxGT+fysXQ53KwmX1mbXBuWpShoRYzy5I+3N8ATNd8rnHAAAA",
+      "origin_world": [
+        -0.02954440607246287,
+        0.09999999999999981,
+        0.15000000000000022
+      ],
+      "axis_world": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "limits": null,
+      "source_joint_type": "RigidJointType",
+      "is_as_built": false,
+      "is_rigid_group": false,
+      "is_suppressed": false,
+      "damping": 0.0,
+      "friction": 0.0,
+      "metadata": {
+        "scope": "root"
+      }
+    },
+    {
+      "id": "/v4BAAAARlJLZXkAH4sIAAAAAAAA/zNQsFAwAEJDBSMgBrOMLIAsQwUTkIiZwndzkaurvTzLpj1YOfcU/6S5QBVGCsZmCuaGJuYWJkapuuamBoa6JhbJyboWJikGuiYGJqYGiUkGpgZpaWC1QDMY0ADYPgMFsHUg601NgSZZAABSDPyWiwAAAA==",
+      "name": "Slider_1",
+      "joint_type": "prismatic",
+      "parent_id": "/v4BAAAARlJLZXkAH4sIAAAAAAAA/32Ouw0CMRBESyChADew0v5sr0vgutjzeUugEAKyKwDRCTk5XZBiRI4mGY2eZgaTJk6UcIrYpqNfUtK7Hp/35XS+vm7743DZJ8FJSqqk1ZQH1IwEar2D6YagqBl9xYwRs2WS2TEXoQI9agMlD/DcDaqwbBo8Otn/rVGdhkhAKbHOBgtoKys0NnFp2p2+z/EDviyG88cAAAA=",
+      "child_id": "/v4BAAAARlJLZXkAH4sIAAAAAAAA/42PsQ0CQQwESyChgGvAku3znX0lQBf/vnMJFEJA9gUgOiEnpwtSXv85QpusViPtLiZJnCjhKmJbHe1JTR89vh7n0+X2vi/Pw3VZCU65JiVREx6gBQnE3MGkIwhKwWnGghE7Oah6L7kAhTUQUoU2ekAVG44SjcU2LqJyRINqMkDGaNC0K3g4D5x7Nqbfm9wdw9sEHCogkxSY+jwDc3TVnLuXtn37tw2/+tWvNxkBAAA=",
+      "origin_world": [
+        -0.13454440607246276,
+        0.07408983719683508,
+        0.17309158311451037
+      ],
+      "axis_world": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "limits": {
+        "lower": -0.045,
+        "upper": 0.019000000000000003,
+        "effort": 100.0,
+        "velocity": 10.0
+      },
+      "source_joint_type": "SliderJointType",
+      "is_as_built": false,
+      "is_rigid_group": false,
+      "is_suppressed": false,
+      "damping": 0.0,
+      "friction": 0.0,
+      "metadata": {
+        "scope": "root"
+      }
+    },
+    {
+      "id": "/v4BAAAARlJLZXkAH4sIAAAAAAAA/zNQsFAwAEJDBSMgBrOMLIAsQwUTkIiZwndzkaurvTzLpj1YOfcU/6S5QBVGCsZmCuaGJuYWJkapuuamBoa6JhbJyboWJikGuiYGJqYGiUkGpgZpaWC1QDMY0ADYPgMFsHUg601NLYBGAQCuu2kpiwAAAA==",
+      "name": "Rigid 13",
+      "joint_type": "fixed",
+      "parent_id": "/v4BAAAARlJLZXkAH4sIAAAAAAAA/31OsRECMQwbgYYBvIDv7MSJkxH4Lez8ewQGoaD7ATg2oadnC1rC0XNqdJJOEoFAAgaa4NQm459S4a3H5305na+v2/44XPaZSJArKIs2SRtqIUZpY2CTlVBICplToYjZMpO+ZeZaGcOiT98yduuKroM0NMiN/2+tubSckqMLV5TIFb17YDET6z4sr+n7/QNTARm1xwAAAA==",
+      "child_id": "/v4BAAAARlJLZXkAH4sIAAAAAAAA/32Ouw0CQQxESyChADdgyfZ5194SoAvffkqgEAKyKwDRCTk5XZCyJ3I0yWj0NDMECgIMNMXi0/EvyfCx4+txPl1u7/v2PFy3SQgsGYzVXKWjJWJUrxVdG6GSJoqVEo0xWyYZHiXz6NiHTHIhwcKuGGaWNagVs/9b0diMpWEM2he4YenKuHhV79FiZd+/fwFVGk4RxwAAAA==",
+      "origin_world": [
+        0.23499999999999813,
+        0.09950000000000024,
+        0.14000000000000035
+      ],
+      "axis_world": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "limits": null,
+      "source_joint_type": "RigidJointType",
+      "is_as_built": false,
+      "is_rigid_group": false,
+      "is_suppressed": false,
+      "damping": 0.0,
+      "friction": 0.0,
+      "metadata": {
+        "scope": "root"
+      }
+    },
+    {
+      "id": "/v4BAAAARlJLZXkAH4sIAAAAAAAA/zNQsFAwAEJDBSMgBrOMLIAsQwUTkIiZwndzkaurvTzLpj1YOfcU/6S5QBVGCsZmCuaGJuYWJkapuuamBoa6JhbJyboWJikGuiYGJqYGiUkGpgZpaWC1QDMY0ADYPgMFsHUg601NLQ0MLQAokGQCiwAAAA==",
+      "name": "Revolute 14",
+      "joint_type": "revolute",
+      "parent_id": "/v4BAAAARlJLZXkAH4sIAAAAAAAA/31OsRECMQwbgYYBvIDv7MSJkxH4Lez8ewQGoaD7ATg2oadnC1rC0XNqdJJOEoFAAgaa4NQm459S4a3H5305na+v2/44XPaZSJArKIs2SRtqIUZpY2CTlVBICplToYjZMpO+ZeZaGcOiT98yduuKroM0NMiN/2+tubSckqMLV5TIFb17YDET6z4sr+n7/QNTARm1xwAAAA==",
+      "child_id": "/v4BAAAARlJLZXkAH4sIAAAAAAAA/32OvQ1CMQyER6BhAC9gyU78k4zA2yIveR6BQSjo3gCITejp2YKWIHp0zfn06XwEAgkYaIpTmY5/icHbj8/7cjpfX7f9cbjsk0iQDZzFi6QNXYlRSu9YZBAKiVJbSSlitkyyr43GcENmcpS2GdbRK4aEmNVNh8b/X02jcS4VabIowY7VxedJrVfXbDV/t38A2DEQlccAAAA=",
+      "origin_world": [
+        0.20499999999999863,
+        0.09949999999999999,
+        0.1400000000000003
+      ],
+      "axis_world": [
+        -1.0,
+        0.0,
+        -8.91651723625116e-16
+      ],
+      "limits": {
+        "lower": null,
+        "upper": null,
+        "effort": 100.0,
+        "velocity": 10.0
+      },
+      "source_joint_type": "RevoluteJointType",
+      "is_as_built": false,
+      "is_rigid_group": false,
+      "is_suppressed": false,
+      "damping": 0.0,
+      "friction": 0.0,
+      "metadata": {
+        "scope": "root"
+      }
+    },
+    {
+      "id": "/v4BAAAARlJLZXkAH4sIAAAAAAAA/zNQsFAwAEJDBSMgBrOMLIAsQwUTkIiZwndzkaurvTzLpj1YOfcU/6S5QBVGCsZmCuaGJuYWJkapuuamBoa6JhbJyboWJikGuiYGJqYGiUkGpgZpaWC1QDMY0ADYPgMFsHUg601NLS1MTAFoSbEPiwAAAA==",
+      "name": "Rigid 15",
+      "joint_type": "fixed",
+      "parent_id": "/v4BAAAARlJLZXkAH4sIAAAAAAAA/31OsRECMQwbgYYBvIDv7MSJkxH4Lez8ewQGoaD7ATg2oadnC1rC0XNqdJJOEoFAAgaa4NQm459S4a3H5305na+v2/44XPaZSJArKIs2SRtqIUZpY2CTlVBICplToYjZMpO+ZeZaGcOiT98yduuKroM0NMiN/2+tubSckqMLV5TIFb17YDET6z4sr+n7/QNTARm1xwAAAA==",
+      "child_id": "/v4BAAAARlJLZXkAH4sIAAAAAAAA/32PsQ1CMQxER6BhgCxgyXacxBkBtkj84xEYhILuD4DYhJ6eLWjJ5/fomtPp6ezDIIEDBZwi1uloT3L4lOPrcT5dbu/7+jxc10lwiDkUkqLCA0pCAlEzUFkQBCVh65jQfScxLm6DFqC6kYIOnYfDWJKmntGz68apaxQbCH2Ig/jsboQRUKIMLdqM7P9PtWVVrg0qjnmJu0FXr9DRiJuVXPW38QuCffuM7wAAAA==",
+      "origin_world": [
+        0.19999999999999837,
+        0.09949999999999999,
+        0.1650000000000003
+      ],
+      "axis_world": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "limits": null,
+      "source_joint_type": "RigidJointType",
+      "is_as_built": false,
+      "is_rigid_group": false,
+      "is_suppressed": false,
+      "damping": 0.0,
+      "friction": 0.0,
+      "metadata": {
+        "scope": "root"
+      }
+    },
+    {
+      "id": "/v4BAAAARlJLZXkAH4sIAAAAAAAA/zNQsFAwAEJDBSMgBrOMLIAsQwUTkIiZwndzkaurvTzLpj1YOfcU/6S5QBVGCsZmCuaGJuYWJkapuuamBoa6JhbJyboWJikGuiYGJqYGiUkGpgZpaWC1QDMY0ADYPgMFsHUg603NDM0NjADNDPF8iwAAAA==",
+      "name": "Rigid 16",
+      "joint_type": "fixed",
+      "parent_id": "/v4BAAAARlJLZXkAH4sIAAAAAAAA/32Ouw0CMRBESyChADew0v5sr0vgutjzeUugEAKyKwDRCTk5XZBiRI4mGY2eZgaTJk6UcIrYpqNfUtK7Hp/35XS+vm7743DZJ8FJSqqk1ZQH1IwEar2D6YagqBl9xYwRs2WS2TEXoQI9agMlD/DcDaqwbBo8Otn/rVGdhkhAKbHOBgtoKys0NnFp2p2+z/EDviyG88cAAAA=",
+      "child_id": "/v4BAAAARlJLZXkAH4sIAAAAAAAA/32OsQ1CMQxER6BhAC9gyXGc2BkBtviOkxEYhIKOARCb0NOzBS1B9Oia0+np7ggEGBLQUmJbLv2SCm/dP+/Hw+nyul0fu/N1EQy5giZREx6ohRKK9Y4mQSgkhTanQnOulkWyNe1tbBijGEqniuaRkYNJ3HVQtv9bId7Co2OeraC4bWhKjs28lZlm1WHf7x9fjLN7xwAAAA==",
+      "origin_world": [
+        -0.04054440607246283,
+        0.1,
+        0.13774999999999998
+      ],
+      "axis_world": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "limits": null,
+      "source_joint_type": "RigidJointType",
+      "is_as_built": false,
+      "is_rigid_group": false,
+      "is_suppressed": false,
+      "damping": 0.0,
+      "friction": 0.0,
+      "metadata": {
+        "scope": "root"
+      }
+    }
+  ],
+  "extraction_issues": [],
+  "metadata": {
+    "occurrence_count": 10,
+    "root_body_count": 0,
+    "export_meshes": true
+  }
+}

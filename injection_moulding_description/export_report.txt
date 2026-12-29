@@ -1,0 +1,41 @@
+fusion2jazzy Export Report
+==========================
+
+Summary
+-------
+Robot name:    injection_moulding_description
+Package name:  injection_moulding_description
+Design intent: hybrid
+Base link:     base_link
+Base mode:     fixed to world (stationary)
+Links:         3 (0 virtual)
+Joints:        2 (2 actuated)
+Export mode:   Gazebo Harmonic + ros2_control
+Collision:     same (separate meshes/collision)
+
+Name Mapping (Original Fusion Name -> Exported URDF Name)
+---------------------------------------------------------
+- [link] base_link:1 -> base_link
+- [link] Slider:1 -> slider
+- [link] pusher:1 -> pusher
+- [joint] Slider_1 -> base_link_to_slider_joint
+- [joint] Revolute 14 -> base_link_to_pusher_joint
+
+Validation Issues
+-----------------
+- [INFO] BASE_LINK_SELECTED (base_link:1): Selected 'base_link:1' as root link (named base_link).
+- [INFO] REVOLUTE_TO_CONTINUOUS (Revolute 14): Converted unlimited revolute joint 'Revolute 14' to 'continuous'.
+- [INFO] MERGED_RIGID_GROUP (base_link:1): Merged rigidly connected links (motor:1, Controller:1, heating barrel :1, Component27:1, Component28:1) into 'base_link:1'.
+- [WARNING] UNCONNECTED_LINK (Mould 1:1): Omitting unconnected link 'Mould 1:1'.
+  Suggestion: Add a joint in Fusion or set unconnected_mode='fix_to_base' to keep it.
+- [WARNING] UNCONNECTED_LINK (Funnel:1): Omitting unconnected link 'Funnel:1'.
+  Suggestion: Add a joint in Fusion or set unconnected_mode='fix_to_base' to keep it.
+
+Build and Launch Commands
+-------------------------
+# Copy or symlink E:\gna hackthon 2026\injection_moulding_description into <ros2_ws>/src/injection_moulding_description, then:
+cd <ros2_ws>
+colcon build --packages-select injection_moulding_description
+source install/setup.bash
+ros2 launch injection_moulding_description display.launch.py
+ros2 launch injection_moulding_description gazebo.launch.py

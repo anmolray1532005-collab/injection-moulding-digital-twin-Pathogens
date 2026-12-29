@@ -1,0 +1,160 @@
+<?xml version="1.0"?>
+<robot name="injection_moulding_description" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:arg name="use_gazebo" default="true"/>
+  <xacro:include filename="$(find injection_moulding_description)/urdf/injection_moulding_description_materials.xacro"/>
+  <xacro:if value="$(arg use_gazebo)">
+    <xacro:include filename="$(find injection_moulding_description)/urdf/injection_moulding_description.gazebo.xacro"/>
+  </xacro:if>
+
+  <link name="world"/>
+
+  <joint name="world_to_base_link_joint" type="fixed">
+    <parent link="world"/>
+    <child link="base_link"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+
+  <link name="base_link">
+    <inertial>
+      <origin xyz="-0.05618031 0.10072712 0.08681358" rpy="0 0 0"/>
+      <mass value="124.60801156"/>
+      <inertia ixx="0.79220289" ixy="0.00222051" ixz="0.45079285" iyy="3.68677461" iyz="-0.00394343" izz="3.70308116"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="file://$(find injection_moulding_description)/meshes/visual/base_link_vis_0.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <material name="steel"/>
+    </visual>
+    <visual>
+      <origin xyz="0.125 0.0995 0.14" rpy="0 0 8.2919782e-15"/>
+      <geometry>
+        <mesh filename="file://$(find injection_moulding_description)/meshes/visual/base_link_vis_1.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <material name="steel_2"/>
+    </visual>
+    <visual>
+      <origin xyz="-0.005 3.0908609e-15 2.2382096e-15" rpy="4.8372244e-15 0 0"/>
+      <geometry>
+        <mesh filename="file://$(find injection_moulding_description)/meshes/visual/base_link_vis_2.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <material name="steel"/>
+    </visual>
+    <visual>
+      <origin xyz="0.13 0.0995 0.14" rpy="-8.0085839e-15 0 0"/>
+      <geometry>
+        <mesh filename="file://$(find injection_moulding_description)/meshes/visual/base_link_vis_3.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <material name="steel_2"/>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.0005 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="file://$(find injection_moulding_description)/meshes/visual/base_link_vis_4.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <material name="steel"/>
+    </visual>
+    <visual>
+      <origin xyz="-0.001 -1.4901161e-09 0.000249998" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="file://$(find injection_moulding_description)/meshes/visual/base_link_vis_5.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <material name="steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="file://$(find injection_moulding_description)/meshes/collision/base_link_col_0.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.125 0.0995 0.14" rpy="0 0 8.2919782e-15"/>
+      <geometry>
+        <mesh filename="file://$(find injection_moulding_description)/meshes/collision/base_link_col_1.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.005 3.0908609e-15 2.2382096e-15" rpy="4.8372244e-15 0 0"/>
+      <geometry>
+        <mesh filename="file://$(find injection_moulding_description)/meshes/collision/base_link_col_2.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.13 0.0995 0.14" rpy="-8.0085839e-15 0 0"/>
+      <geometry>
+        <mesh filename="file://$(find injection_moulding_description)/meshes/collision/base_link_col_3.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 -0.0005 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="file://$(find injection_moulding_description)/meshes/collision/base_link_col_4.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.001 -1.4901161e-09 0.000249998" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="file://$(find injection_moulding_description)/meshes/collision/base_link_col_5.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="slider">
+    <inertial>
+      <origin xyz="0.01038748 0.02611324 -0.02522086" rpy="0 0 0"/>
+      <mass value="1.25754244"/>
+      <inertia ixx="0.00169594" ixy="2.1661194e-07" ixz="0.0000051072" iyy="0.0007232139" iyz="-4.70654e-07" izz="0.00106699"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.12954441 -0.07408984 -0.17309158" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="file://$(find injection_moulding_description)/meshes/visual/slider_vis_0.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <material name="steel"/>
+    </visual>
+    <collision>
+      <origin xyz="0.12954441 -0.07408984 -0.17309158" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="file://$(find injection_moulding_description)/meshes/collision/slider_col_0.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="pusher">
+    <inertial>
+      <origin xyz="-0.05177553 -0.0000104915 -0.0000187242" rpy="0 0 0"/>
+      <mass value="0.47154127"/>
+      <inertia ixx="0.0000425209" ixy="-4.530317e-07" ixz="3.4475061e-07" iyy="0.00125968" iyz="8.0524738e-10" izz="0.0012597"/>
+    </inertial>
+    <visual>
+      <origin xyz="-0.075 0 0" rpy="0 2.5639296e-15 1.8753763e-15"/>
+      <geometry>
+        <mesh filename="file://$(find injection_moulding_description)/meshes/visual/pusher_vis_0.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <material name="steel_2"/>
+    </visual>
+    <collision>
+      <origin xyz="-0.075 0 0" rpy="0 2.5639296e-15 1.8753763e-15"/>
+      <geometry>
+        <mesh filename="file://$(find injection_moulding_description)/meshes/collision/pusher_col_0.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="base_link_to_slider_joint" type="prismatic">
+    <parent link="base_link"/>
+    <child link="slider"/>
+    <origin xyz="-0.13454441 0.07408984 0.17309158" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <!-- Exact collision-free mold bay stroke: 0.000 m (2 mm clear of rear wall) to 0.054 m (2 mm clear of fixed platen) -->
+    <limit lower="0.0" upper="0.054" effort="100" velocity="10"/>
+  </joint>
+
+  <joint name="base_link_to_pusher_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="pusher"/>
+    <origin xyz="0.205 0.0995 0.14" rpy="0 0 0"/>
+    <axis xyz="-1 -2.3401086e-15 2.5357126e-15"/>
+  </joint>
+</robot>
